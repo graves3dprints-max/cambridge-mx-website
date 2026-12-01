@@ -305,4 +305,99 @@ document.getElementById("kxfGallery").classList.remove("open");
 document.body.style.overflow="";
 }
 </script>
-</body></html>
+<style>
+.bike-gallery{
+display:none;
+position:fixed;
+inset:0;
+z-index:9999;
+background:rgba(0,0,0,.92);
+padding:30px;
+overflow:auto
+}
+.bike-gallery.open{display:block}
+.bike-gallery-box{
+max-width:1000px;
+margin:30px auto;
+background:#101316;
+border:1px solid #292e34;
+border-radius:15px;
+padding:25px
+}
+.bike-gallery-top{
+display:flex;
+justify-content:space-between;
+align-items:center
+}
+.bike-gallery-top h2{
+font:38px Anton,sans-serif;
+margin:0
+}
+.bike-gallery-close{
+background:none;
+border:0;
+color:white;
+font-size:35px;
+cursor:pointer
+}
+.bike-gallery-images{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+margin-top:20px
+}
+.bike-gallery-images img{
+width:100%;
+height:350px;
+object-fit:contain;
+background:#070809;
+border-radius:10px
+}
+@media(max-width:700px){
+.bike-gallery-images{grid-template-columns:1fr}
+}
+</style>
+
+<div id="hondaGallery" class="bike-gallery">
+<div class="bike-gallery-box">
+
+<div class="bike-gallery-top">
+<h2>2002 Honda CR125R</h2>
+<button class="bike-gallery-close" onclick="closeBikeGallery('hondaGallery')">×</button>
+</div>
+
+<div class="bike-gallery-images">
+
+<img src="assets/9C6922FF-8C22-47F2-9723-B516F2262A27.png">
+
+<img src="assets/honda 1.jpeg">
+<img src="assets/honda 2.jpeg">
+<img src="assets/honda 3.jpeg">
+<img src="assets/honda 4.jpeg">
+<img src="assets/honda 5.jpeg">
+
+</div>
+
+<h3>£3,650</h3>
+
+<p>2002 Honda CR125R. New pads and marks to the plastics.</p>
+
+<a class="btn green"
+href="https://wa.me/447398269750?text=Hi%20Cambridge%20MX%2C%20I%27m%20interested%20in%20the%202002%20Honda%20CR125R">
+WHATSAPP ABOUT THIS HONDA
+</a>
+
+</div>
+</div>
+
+<script>
+function openBikeGallery(id){
+document.getElementById(id).classList.add("open");
+document.body.style.overflow="hidden";
+}
+
+function closeBikeGallery(id){
+document.getElementById(id).classList.remove("open");
+document.body.style.overflow="";
+}
+</script></body></html>
